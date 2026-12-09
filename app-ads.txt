@@ -1,0 +1,6 @@
+# Remox Remote (com.remox.remote) - Authorized Sellers for Apps (app-ads.txt)
+# Google AdMob (Publisher ID extracted from your AndroidManifest.xml)
+google.com, pub-6887727350069525, DIRECT, f08c47fec0942fa0
+
+# AppLovin MAX & Unity Ads
+# بعد تفعيل حسابات AppLovin MAX و Unity Ads، الصق أسطر app-ads.txt الرسمية من لوحة كل شبكة أسفل هذا السطر مباشرة:

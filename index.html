@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remox Remote — Smart TV Remote &amp; Controller</title>
+  <meta name="description" content="Remox Remote: All-in-one Android Smart TV &amp; Google TV remote control, IR blaster, virtual gamepad, touchpad, and local media casting." />
+  <style>
+    :root {
+      --bg: #0b1017;
+      --surface: #141c27;
+      --surface-2: #1b2635;
+      --border: #253447;
+      --text: #eef4fa;
+      --muted: #9db0c4;
+      --accent: #00e5ff;
+      --accent-2: #00e676;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #132235 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 16, 23, 0.85);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #007cf0);
+      display: grid;
+      place-items: center;
+      color: #061018;
+      font-weight: 900;
+      font-size: 1rem;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+    .lang-btn {
+      background: var(--surface-2);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-btn:hover { border-color: var(--accent); }
+    .hero {
+      text-align: center;
+      padding: 64px 0 44px;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(0, 229, 255, 0.1);
+      color: var(--accent);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      line-height: 1.25;
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+    .hero p {
+      color: var(--muted);
+      max-width: 680px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #00b8d4);
+      color: #061018;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    section { padding: 36px 0; }
+    .section-title {
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+      color: #fff;
+      font-weight: 800;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .steps {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .steps ol {
+      padding-inline-start: 22px;
+      color: var(--muted);
+    }
+    .steps li { margin-bottom: 10px; }
+    .steps strong { color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 44px;
+      padding: 28px 0 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="ar"] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="en"] span[data-lang="en"], html[lang="en"] a[data-lang="en"] { display: inline; }
+    html[lang="ar"] span[data-lang="ar"], html[lang="ar"] a[data-lang="ar"] { display: inline; }
+    html[lang="ar"] span[data-lang="en"], html[lang="ar"] a[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">R</div>
+        <span>Remox Remote</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features"><span data-lang="ar">الميزات</span><span data-lang="en">Features</span></a>
+        <a href="#setup"><span data-lang="ar">دليل الربط</span><span data-lang="en">Setup Guide</span></a>
+        <a href="privacy.html"><span data-lang="ar">سياسة الخصوصية</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="delete-account.html"><span data-lang="ar">حذف الحساب</span><span data-lang="en">Delete Account</span></a>
+        <button class="lang-btn" id="langToggle" type="button">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">Android TV &bull; Google TV &bull; IR Blaster</div>
+      <div data-lang="ar">
+        <h1>تحكّم بشاشتك الذكية بمرونة وسرعة فائقة</h1>
+        <p>
+          <strong>Remox Remote</strong> يحوّل هاتفك إلى ريموت كنترول متكامل لشاشات Android TV وGoogle TV، مع لوحة لمس دقيقة، كيبورد فوري، بحث صوتي، يد ألعاب افتراضية، ودعم الأشعة تحت الحمراء (IR).
+        </p>
+      </div>
+      <div data-lang="en">
+        <h1>Control Your Smart TV With Speed &amp; Precision</h1>
+        <p>
+          <strong>Remox Remote</strong> turns your smartphone into a complete controller for Android TV and Google TV — featuring a responsive touchpad, instant keyboard, voice search, virtual gamepad, and IR blaster support.
+        </p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.remox.remote" target="_blank" rel="noopener">
+          <span data-lang="ar">تحميل من Google Play</span>
+          <span data-lang="en">Get it on Google Play</span>
+        </a>
+        <a class="btn btn-secondary" href="privacy.html">
+          <span data-lang="ar">سياسة الخصوصية</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="features">
+      <div data-lang="ar">
+        <h2 class="section-title">أبرز ميزات Remox Remote</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>تحكم ذكي عبر Wi-Fi وGoogle TV</h3>
+            <p>اكتشاف تلقائي سريع لشاشات Android TV وGoogle TV على نفس الشبكة المحلية مع استجابة فورية للأزرار والتنقل.</p>
+          </div>
+          <div class="card">
+            <h3>ماوس ولوحة لمس وكيبورد</h3>
+            <p>تحريك المؤشر بسلاسة، الكتابة واللصق مباشرةً من لوحة مفاتيح هاتفك، ودعم البحث الصوتي على الشاشة.</p>
+          </div>
+          <div class="card">
+            <h3>ريموت الأشعة تحت الحمراء (IR)</h3>
+            <p>تحكم مباشر بالتلفاز عبر مستشعر IR المدمج في هاتفك حتى بدون اتصال بالإنترنت أو شبكة واي فاي.</p>
+          </div>
+          <div class="card">
+            <h3>يد تحكم للألعاب (Gamepad)</h3>
+            <p>لوحة ألعاب افتراضية قابلة للتخصيص بالكامل لتجربة لعب مريحة على شاشة التلفاز.</p>
+          </div>
+          <div class="card">
+            <h3>مشاركة الوسائط المحلية</h3>
+            <p>إرسال الصور والفيديوهات والملفات من جهازك إلى الشاشة عبر شبكتك المنزلية بكل سهولة وأمان.</p>
+          </div>
+          <div class="card">
+            <h3>ثيمات متعددة ولغات متنوعة</h3>
+            <p>واجهة داكنة عصرية قابلة للتخصيص مع دعم 6 لغات (العربية، الإنجليزية، التركية، الألمانية، الإسبانية، الفرنسية).</p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang="en">
+        <h2 class="section-title">Key Features</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Smart Wi-Fi &amp; Google TV Control</h3>
+            <p>Fast automatic TV discovery on your local Wi-Fi network with instant navigation and media controls.</p>
+          </div>
+          <div class="card">
+            <h3>Touchpad, Mouse &amp; Keyboard</h3>
+            <p>Smooth pointer control, instant text typing and clipboard paste from your phone, plus voice search support.</p>
+          </div>
+          <div class="card">
+            <h3>IR Blaster Support</h3>
+            <p>Control compatible televisions directly through your phone's built-in IR blaster without needing Wi-Fi.</p>
+          </div>
+          <div class="card">
+            <h3>Customizable Virtual Gamepad</h3>
+            <p>Design and use custom virtual controller layouts to play games comfortably on your big screen.</p>
+          </div>
+          <div class="card">
+            <h3>Local Media &amp; File Sharing</h3>
+            <p>Cast user-selected photos, videos, and files over your local home network directly to your TV.</p>
+          </div>
+          <div class="card">
+            <h3>Themes &amp; Multi-Language UI</h3>
+            <p>Modern dark interface with customizable themes and support for 6 languages (AR, EN, TR, DE, ES, FR).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup">
+      <div class="steps">
+        <div data-lang="ar">
+          <h2 class="section-title">دليل البدء السريع</h2>
+          <ol>
+            <li>ثبّت تطبيق <strong>Remox Remote</strong> على هاتفك من متجر Google Play.</li>
+            <li>تأكد من اتصال الهاتف والتلفاز الذكي على نفس شبكة الواي فاي المنزلية.</li>
+            <li>افتح التطبيق واضغط على زر البحث للاتصال بشاشتك عبر وضع Google TV أو التطبيق المرافق على الشاشة.</li>
+            <li>إذا كان هاتفك يحتوي على مستشعر أشعة تحت الحمراء (IR)، يمكنك إعداد ريموت IR مباشرةً من القائمة.</li>
+          </ol>
+        </div>
+        <div data-lang="en">
+          <h2 class="section-title">Quick Setup Guide</h2>
+          <ol>
+            <li>Install <strong>Remox Remote</strong> on your phone from Google Play.</li>
+            <li>Connect both your smartphone and Smart TV to the same local Wi-Fi network.</li>
+            <li>Open the app and scan for your TV to connect via Google TV mode or the companion TV app.</li>
+            <li>If your phone includes an IR blaster, you can also configure IR Remote mode directly in the app.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        &copy; 2026 Remox Remote (<code>com.remox.remote</code>) &bull;
+        <span data-lang="ar">للتواصل والدعم:</span>
+        <span data-lang="en">Support:</span>
+        <a href="mailto:remox046@gmail.com">remox046@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html"><span data-lang="ar">سياسة الخصوصية</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="delete-account.html"><span data-lang="ar">حذف الحساب والبيانات</span><span data-lang="en">Account Deletion</span></a>
+        <a href="app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById("langToggle");
+      function setLang(lang) {
+        html.lang = lang;
+        html.dir = lang === "ar" ? "rtl" : "ltr";
+        btn.textContent = lang === "ar" ? "English" : "العربية";
+        try { localStorage.setItem("remox_site_lang", lang); } catch (e) {}
+      }
+      var saved = null;
+      try { saved = localStorage.getItem("remox_site_lang"); } catch (e) {}
+      if (saved === "ar" || saved === "en") {
+        setLang(saved);
+      } else {
+        var navLang = (navigator.language || "en").toLowerCase();
+        setLang(navLang.startsWith("ar") ? "ar" : "en");
+      }
+      btn.addEventListener("click", function () {
+        setLang(html.lang === "ar" ? "en" : "ar");
+      });
+    })();
+  </script>
+</body>
+</html>

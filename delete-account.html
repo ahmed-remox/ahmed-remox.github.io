@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Remox Remote</title>
+  <style>
+    :root {
+      --bg: #0b1017;
+      --surface: #141c27;
+      --border: #253447;
+      --text: #eef4fa;
+      --muted: #a6b8ca;
+      --accent: #00e5ff;
+      --danger: #ff5252;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 780px; margin: 0 auto; padding: 28px 20px 60px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-btn {
+      background: #1b2635;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 10px; color: #fff; }
+    h2 { font-size: 1.12rem; color: var(--accent); margin: 20px 0 8px; }
+    p, li { color: var(--muted); margin-bottom: 8px; }
+    ul, ol { padding-inline-start: 22px; margin-bottom: 12px; }
+    strong { color: var(--text); }
+    .cta {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--danger);
+      color: #fff;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 10px;
+    }
+    .cta:hover { text-decoration: none; opacity: 0.92; }
+    [data-lang="ar"] { display: none; }
+    html[lang="ar"] [data-lang="en"] { display: none; }
+    html[lang="ar"] [data-lang="ar"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a href="index.html">&larr; Remox Remote Home</a>
+      <button class="lang-btn" id="langToggle" type="button">العربية</button>
+    </div>
+
+    <div class="card">
+      <div data-lang="en">
+        <h1>Account &amp; Data Deletion Request</h1>
+        <p>
+          Users of <strong>Remox Remote</strong> (<code>com.remox.remote</code>) can request complete deletion of their account and all associated cloud records at any time.
+        </p>
+
+        <h2>How to Request Deletion</h2>
+        <ol>
+          <li>Send an email from the Google account address linked to Remox Remote to <strong>remox046@gmail.com</strong>.</li>
+          <li>Use the subject line: <strong>Account Deletion Request - Remox Remote</strong>.</li>
+          <li>Our team will verify ownership and permanently delete your data within <strong>7 business days</strong>.</li>
+        </ol>
+
+        <h2>Data That Will Be Permanently Deleted</h2>
+        <ul>
+          <li>Firebase Authentication user record (UID, email address, display name).</li>
+          <li>Cloud-synced access timers, ad reward logs, and VIP status metadata in Firebase Realtime Database.</li>
+        </ul>
+
+        <h2>Data Retained for Legal / Billing Compliance</h2>
+        <p>
+          Google Play purchase receipts and subscription billing history are managed directly by Google Play under Google's retention policies. Please cancel any active subscription through Google Play before deleting your account.
+        </p>
+
+        <a class="cta" href="mailto:remox046@gmail.com?subject=Account%20Deletion%20Request%20-%20Remox%20Remote">
+          Request Account Deletion via Email
+        </a>
+      </div>
+
+      <div data-lang="ar">
+        <h1>طلب حذف الحساب والبيانات</h1>
+        <p>
+          يمكن لمستخدمي تطبيق <strong>Remox Remote</strong> (<code>com.remox.remote</code>) طلب الحذف النهائي لحسابهم وجميع البيانات السحابية المرتبطة به في أي وقت.
+        </p>
+
+        <h2>خطوات طلب الحذف</h2>
+        <ol>
+          <li>أرسل رسالة بريد إلكتروني من نفس حساب Google المسجّل في التطبيق إلى: <strong>remox046@gmail.com</strong>.</li>
+          <li>اجعل عنوان الرسالة: <strong>Account Deletion Request - Remox Remote</strong>.</li>
+          <li>سيقوم فريق الدعم بالتحقق من ملكية الحساب وحذف جميع بياناتك نهائياً خلال مدة أقصاها <strong>7 أيام عمل</strong>.</li>
+        </ol>
+
+        <h2>البيانات التي سيتم حذفها نهائياً</h2>
+        <ul>
+          <li>سجل المصادقة في Firebase Auth (معرّف الحساب UID والبريد الإلكتروني والاسم).</li>
+          <li>جميع المؤقتات السحابية وسجلات مكافآت الإعلانات وحالة VIP في Firebase Realtime Database.</li>
+        </ul>
+
+        <h2>ملاحظة حول الاشتراكات</h2>
+        <p>
+          تُدار فواتير وسجلات الدفع مباشرةً من قبل Google Play وفق سياساته. يرجى إلغاء أي اشتراك VIP نشط من إعدادات Google Play قبل حذف الحساب.
+        </p>
+
+        <a class="cta" href="mailto:remox046@gmail.com?subject=Account%20Deletion%20Request%20-%20Remox%20Remote">
+          إرسال طلب حذف الحساب عبر البريد
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById("langToggle");
+      function setLang(lang) {
+        html.lang = lang;
+        html.dir = lang === "ar" ? "rtl" : "ltr";
+        btn.textContent = lang === "ar" ? "English" : "العربية";
+      }
+      var params = new URLSearchParams(window.location.search);
+      setLang(params.get("lang") === "ar" ? "ar" : "en");
+      btn.addEventListener("click", function () {
+        setLang(html.lang === "ar" ? "en" : "ar");
+      });
+    })();
+  </script>
+</body>
+</html>

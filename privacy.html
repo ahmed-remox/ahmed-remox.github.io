@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Remox Remote</title>
+  <meta name="description" content="Official Privacy Policy for Remox Remote (com.remox.remote)." />
+  <style>
+    :root {
+      --bg: #0b1017;
+      --surface: #141c27;
+      --border: #253447;
+      --text: #eef4fa;
+      --muted: #a6b8ca;
+      --accent: #00e5ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 880px; margin: 0 auto; padding: 28px 20px 60px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-btn {
+      background: #1b2635;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 6px; color: #fff; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    h2 {
+      font-size: 1.18rem;
+      color: var(--accent);
+      margin-top: 24px;
+      margin-bottom: 10px;
+    }
+    p { color: var(--muted); margin-bottom: 12px; }
+    ul { color: var(--muted); padding-inline-start: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    code {
+      background: #1b2635;
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 0.9em;
+    }
+    [data-lang="ar"] { display: none; }
+    html[lang="ar"] [data-lang="en"] { display: none; }
+    html[lang="ar"] [data-lang="ar"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a href="index.html">&larr; Remox Remote Home</a>
+      <button class="lang-btn" id="langToggle" type="button">العربية</button>
+    </div>
+
+    <article class="card">
+      <!-- ENGLISH VERSION (Default for Google Play Reviewers & Crawlers) -->
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Application: <strong>Remox Remote</strong> (<code>com.remox.remote</code>)<br />
+          Effective Date: <strong>December 9, 2026</strong>
+        </p>
+
+        <p>
+          This Privacy Policy describes how <strong>Remox Remote</strong> ("we", "our", or "the App") collects, uses, and protects your information when you use our mobile application. By using Remox Remote, you agree to the practices described in this policy.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account Information (Google Sign-In / Firebase Authentication):</strong> If you sign in with Google, we receive your Firebase User ID (UID), email address, and basic profile name strictly to authenticate your session, synchronize feature timers, and verify VIP subscription status.</li>
+          <li><strong>Advertising &amp; Analytics Data:</strong> We use third-party advertising and analytics partners (Google AdMob, AppLovin MAX, Unity Ads, and Firebase Analytics) that may collect device identifiers (such as the Google Advertising ID), IP address, app interactions, and approximate location to serve and measure ads.</li>
+          <li><strong>Diagnostics &amp; Crash Logs:</strong> We use Firebase Crashlytics to collect anonymous crash logs and device technical metrics (Android version, device model) to fix bugs and improve app stability.</li>
+          <li><strong>In-App Purchases &amp; Subscriptions:</strong> All VIP subscriptions and payments are processed securely by Google Play Billing. We do not collect or store your credit card or banking details.</li>
+        </ul>
+
+        <h2>2. App Permissions &amp; How They Are Used</h2>
+        <ul>
+          <li><strong>Internet, Wi-Fi &amp; Network State:</strong> Used to discover and communicate with your Smart TV / Google TV over your local Wi-Fi network, sync remote configuration, and verify rewarded ad sessions.</li>
+          <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only when you actively trigger voice search to transmit your voice command directly to your TV. Audio is not recorded or stored on our servers.</li>
+          <li><strong>Infrared Blaster (<code>TRANSMIT_IR</code>):</strong> Used solely to send standard infrared remote signals from supported phones to your television.</li>
+          <li><strong>Media &amp; File Access (Photos, Videos, File Picker):</strong> Used strictly when you manually select local photos, videos, or files on your phone to cast or transfer them over your local Wi-Fi network to your TV. Files are never uploaded to our external servers.</li>
+          <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Optional permission used only if you enable the floating quick-remote bubble.</li>
+          <li><strong>Notifications &amp; Media Playback Foreground Service:</strong> Used to keep local Wi-Fi casting running reliably in the background and deliver important service updates.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <p>The App uses trusted third-party SDKs governed by their own privacy policies:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services &amp; Google AdMob</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase (Auth, Realtime Database, Analytics, Crashlytics, Remote Config)</a></li>
+          <li><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin MAX</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads</a></li>
+        </ul>
+
+        <h2>4. Data Security &amp; Retention</h2>
+        <p>
+          All communications between the App and our cloud backend are encrypted in transit using HTTPS/TLS. We retain account metadata only for as long as your account remains active or as needed to provide the service.
+        </p>
+
+        <h2>5. Account &amp; Data Deletion</h2>
+        <p>
+          You can request permanent deletion of your Remox Remote account and associated cloud data at any time. Please visit our dedicated <a href="delete-account.html">Account &amp; Data Deletion Page</a> for step-by-step instructions.
+        </p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          Remox Remote is not directed to children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal data to us, please contact us so we can delete it promptly.
+        </p>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect improvements or legal requirements. Any updates will be published on this page with a revised effective date.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions regarding this Privacy Policy or your data rights, contact us at:
+          <a href="mailto:remox046@gmail.com">remox046@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- ARABIC VERSION -->
+      <div data-lang="ar">
+        <h1>سياسة الخصوصية</h1>
+        <p class="meta">
+          التطبيق: <strong>Remox Remote</strong> (<code>com.remox.remote</code>)<br />
+          تاريخ السريان: <strong>9 ديسمبر 2026</strong>
+        </p>
+
+        <p>
+          توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <strong>Remox Remote</strong> مع بياناتك والمعلومات اللازمة لتشغيل خدمات التطبيق وحمايتها. باستخدامك للتطبيق فإنك توافق على الممارسات الموضحة أدناه.
+        </p>
+
+        <h2>1. المعلومات التي يتم جمعها</h2>
+        <ul>
+          <li><strong>بيانات الحساب (تسجيل الدخول بجوجل / Firebase Auth):</strong> عند تسجيل الدخول بحساب Google، نستخدم معرّف المستخدم (UID) والبريد الإلكتروني والاسم الأساسي فقط لتوثيق الجلسة ومزامنة المؤقتات والتحقق من اشتراك VIP.</li>
+          <li><strong>الإعلانات والتحليلات:</strong> نستخدم شبكات إعلانية وتحليلية معتمدة (Google AdMob، وAppLovin MAX، وUnity Ads، وFirebase Analytics) قد تجمع معرّف الإعلانات (Advertising ID) وعنوان IP وتفاعلات الإعلانات لعرض إعلانات مناسبة وقياس أدائها.</li>
+          <li><strong>تقارير الأعطال والأداء:</strong> نستخدم Firebase Crashlytics لجمع تقارير الأخطاء التقنية (إصدار أندرويد ونوع الجهاز) لتحسين استقرار التطبيق وإصلاح المشاكل.</li>
+          <li><strong>الاشتراكات والمدفوعات:</strong> تتم جميع اشتراكات VIP حصرياً وبأمان عبر نظام الفوترة الرسمي في Google Play، ولا نطلع على أي بيانات بنكية أو بطاقات دفع ولا نخزنها.</li>
+        </ul>
+
+        <h2>2. أذونات التطبيق والغرض منها</h2>
+        <ul>
+          <li><strong>الإنترنت وحالة الشبكة والواي فاي:</strong> لاكتشاف التلفاز الذكي والاتصال به عبر شبكة الواي فاي المحلية، ومزامنة الإعدادات السحابية والتحقق من مكافآت الإعلانات.</li>
+          <li><strong>الميكروفون (<code>RECORD_AUDIO</code>):</strong> يُستخدم فقط عند ضغطك على زر البحث الصوتي لإرسال الأمر الصوتي مباشرةً إلى الشاشة؛ ولا يتم تسجيل الصوت أو حفظه على خوادمنا.</li>
+          <li><strong>الأشعة تحت الحمراء (<code>TRANSMIT_IR</code>):</strong> يُستخدم فقط لإرسال إشارات الريموت عبر مستشعر IR في الهواتف الداعمة.</li>
+          <li><strong>الوسائط والملفات المحلية:</strong> يُستخدم حصراً عندما تختار يدوياً صوراً أو فيديوهات أو ملفات من هاتفك لبثها أو نقلها إلى شاشتك عبر الشبكة المحلية، ولا تُرفع هذه الملفات إلى أي خادم خارجي.</li>
+          <li><strong>الظهور فوق التطبيقات الأخرى:</strong> إذن اختياري يُستخدم فقط في حال تفعيلك لفقاعة الريموت العائمة.</li>
+          <li><strong>الإشعارات وخدمة البث المحلي:</strong> للحفاظ على استمرارية بث الوسائط المحلية دون انقطاع وتلقي الإشعارات المهمة.</li>
+        </ul>
+
+        <h2>3. خدمات الطرف الثالث</h2>
+        <p>يعتمد التطبيق على مكتبات خارجية موثوقة تخضع لسياسات الخصوصية الخاصة بها:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">خدمات Google Play وGoogle AdMob</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase (المصادقة، قاعدة البيانات، التحليلات، Crashlytics)</a></li>
+          <li><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin MAX</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads</a></li>
+        </ul>
+
+        <h2>4. أمان البيانات والاحتفاظ بها</h2>
+        <p>
+          تُشفّر جميع الاتصالات بين التطبيق والخوادم السحابية عبر بروتوكول HTTPS/TLS. نحتفظ ببيانات حسابك الأساسية فقط طالما كان حسابك نشطاً أو بالقدر اللازم لتقديم الخدمة.
+        </p>
+
+        <h2>5. حذف الحساب والبيانات</h2>
+        <p>
+          يحق لك في أي وقت طلب الحذف النهائي لحسابك في Remox Remote وكافة البيانات السحابية المرتبطة به عبر زيارة <a href="delete-account.html">صفحة حذف الحساب والبيانات</a>.
+        </p>
+
+        <h2>6. خصوصية الأطفال</h2>
+        <p>
+          تطبيق Remox Remote غير موجّه للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية منهم. في حال تبين جمع أي بيانات لطفل عن طريق الخطأ، يُرجى التواصل معنا لحذفها فوراً.
+        </p>
+
+        <h2>7. تحديثات سياسة الخصوصية</h2>
+        <p>
+          قد نقوم بتحديث هذه السياسة من وقت لآخر لتتوافق مع التحسينات أو المتطلبات القانونية، وسيتم نشر أي تعديل على هذه الصفحة مع تحديث تاريخ السريان.
+        </p>
+
+        <h2>8. تواصل معنا</h2>
+        <p>
+          لأي استفسار حول سياسة الخصوصية أو حقوق بياناتك، يمكنك مراسلتنا عبر البريد الإلكتروني:
+          <a href="mailto:remox046@gmail.com">remox046@gmail.com</a>
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById("langToggle");
+      function setLang(lang) {
+        html.lang = lang;
+        html.dir = lang === "ar" ? "rtl" : "ltr";
+        btn.textContent = lang === "ar" ? "English" : "العربية";
+      }
+      // Keep English default for reviewers unless user explicitly switches or URL has ?lang=ar
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("lang") === "ar") {
+        setLang("ar");
+      } else {
+        setLang("en");
+      }
+      btn.addEventListener("click", function () {
+        setLang(html.lang === "ar" ? "en" : "ar");
+      });
+    })();
+  </script>
+</body>
+</html>
