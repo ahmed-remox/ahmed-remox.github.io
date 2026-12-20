@@ -4,10 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Account &amp; Data Deletion — Remox Remote</title>
+  <meta name="description" content="How to permanently delete your Remox Remote account and associated cloud data." />
   <style>
     :root {
       --bg: #0b1017;
       --surface: #141c27;
+      --surface-2: #1b2635;
       --border: #253447;
       --text: #eef4fa;
       --muted: #a6b8ca;
@@ -28,12 +30,14 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
       margin-bottom: 24px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
     .lang-btn {
-      background: #1b2635;
+      background: var(--surface-2);
       color: var(--accent);
       border: 1px solid var(--border);
       border-radius: 999px;
@@ -41,6 +45,7 @@
       font-weight: 700;
       cursor: pointer;
     }
+    .lang-btn:hover { border-color: var(--accent); }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -48,13 +53,28 @@
       padding: 28px;
     }
     h1 { font-size: 1.7rem; margin-bottom: 10px; color: #fff; }
-    h2 { font-size: 1.12rem; color: var(--accent); margin: 20px 0 8px; }
+    h2 { font-size: 1.12rem; color: var(--accent); margin: 22px 0 8px; }
     p, li { color: var(--muted); margin-bottom: 8px; }
     ul, ol { padding-inline-start: 22px; margin-bottom: 12px; }
     strong { color: var(--text); }
+    code {
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 0.9em;
+    }
+    .note-box {
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.25);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-top: 16px;
+    }
+    .note-box p { margin-bottom: 0; }
     .cta {
       display: inline-block;
-      margin-top: 14px;
+      margin-top: 16px;
       background: var(--danger);
       color: #fff;
       font-weight: 700;
@@ -65,12 +85,19 @@
     [data-lang="ar"] { display: none; }
     html[lang="ar"] [data-lang="en"] { display: none; }
     html[lang="ar"] [data-lang="ar"] { display: block; }
+    html[lang="ar"] span[data-lang="ar"] { display: inline; }
+    html[lang="ar"] span[data-lang="en"] { display: none; }
+    html[lang="en"] span[data-lang="en"] { display: inline; }
+    html[lang="en"] span[data-lang="ar"] { display: none; }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="topbar">
-      <a href="index.html">&larr; Remox Remote Home</a>
+      <a href="index.html">
+        <span data-lang="en">&larr; Remox Home</span>
+        <span data-lang="ar">&rarr; الرئيسية - Remox</span>
+      </a>
       <button class="lang-btn" id="langToggle" type="button">العربية</button>
     </div>
 
@@ -78,10 +105,17 @@
       <div data-lang="en">
         <h1>Account &amp; Data Deletion Request</h1>
         <p>
-          Users of <strong>Remox Remote</strong> (<code>com.remox.remote</code>) can request complete deletion of their account and all associated cloud records at any time.
+          Users of <strong>Remox Remote</strong> (<code>com.remox.remote</code>) can permanently delete their account and all associated cloud records at any time — either directly inside the app or via email without reinstalling the app.
         </p>
 
-        <h2>How to Request Deletion</h2>
+        <h2>Option 1: Instant Deletion Inside the App</h2>
+        <ol>
+          <li>Open <strong>Remox Remote</strong> on your phone and open the side navigation drawer.</li>
+          <li>Tap on your signed-in Google account header to open account details.</li>
+          <li>Tap <strong>Delete Account</strong> and confirm the prompt. Your Firebase account and cloud records will be deleted immediately.</li>
+        </ol>
+
+        <h2>Option 2: Request Deletion via Web / Email</h2>
         <ol>
           <li>Send an email from the Google account address linked to Remox Remote to <strong>remox046@gmail.com</strong>.</li>
           <li>Use the subject line: <strong>Account Deletion Request - Remox Remote</strong>.</li>
@@ -96,8 +130,14 @@
 
         <h2>Data Retained for Legal / Billing Compliance</h2>
         <p>
-          Google Play purchase receipts and subscription billing history are managed directly by Google Play under Google's retention policies. Please cancel any active subscription through Google Play before deleting your account.
+          Google Play purchase receipts and subscription billing history are managed directly by Google Play under Google's retention policies. Please cancel any active VIP subscription through Google Play before deleting your account.
         </p>
+
+        <div class="note-box">
+          <p>
+            <strong>Note for Remox Remote TV (<code>com.remox.tv</code>):</strong> The companion TV app does not require or store user accounts. Uninstalling it from your TV removes all local app settings automatically.
+          </p>
+        </div>
 
         <a class="cta" href="mailto:remox046@gmail.com?subject=Account%20Deletion%20Request%20-%20Remox%20Remote">
           Request Account Deletion via Email
@@ -107,10 +147,17 @@
       <div data-lang="ar">
         <h1>طلب حذف الحساب والبيانات</h1>
         <p>
-          يمكن لمستخدمي تطبيق <strong>Remox Remote</strong> (<code>com.remox.remote</code>) طلب الحذف النهائي لحسابهم وجميع البيانات السحابية المرتبطة به في أي وقت.
+          يمكن لمستخدمي تطبيق <strong>Remox Remote</strong> (<code>com.remox.remote</code>) حذف حسابهم وجميع البيانات السحابية المرتبطة به نهائياً في أي وقت، إما مباشرةً من داخل التطبيق أو عبر البريد الإلكتروني دون الحاجة لإعادة تثبيت التطبيق.
         </p>
 
-        <h2>خطوات طلب الحذف</h2>
+        <h2>الخيار الأول: الحذف الفوري من داخل التطبيق</h2>
+        <ol>
+          <li>افتح تطبيق <strong>Remox Remote</strong> على هاتفك وافتح القائمة الجانبية.</li>
+          <li>اضغط على بيانات حسابك المسجّل بأعلى القائمة.</li>
+          <li>اضغط على زر <strong>حذف الحساب (Delete Account)</strong> وأكّد العملية، وسيتم حذف حسابك وبياناتك السحابية فوراً.</li>
+        </ol>
+
+        <h2>الخيار الثاني: طلب الحذف عبر البريد الإلكتروني</h2>
         <ol>
           <li>أرسل رسالة بريد إلكتروني من نفس حساب Google المسجّل في التطبيق إلى: <strong>remox046@gmail.com</strong>.</li>
           <li>اجعل عنوان الرسالة: <strong>Account Deletion Request - Remox Remote</strong>.</li>
@@ -127,6 +174,12 @@
         <p>
           تُدار فواتير وسجلات الدفع مباشرةً من قبل Google Play وفق سياساته. يرجى إلغاء أي اشتراك VIP نشط من إعدادات Google Play قبل حذف الحساب.
         </p>
+
+        <div class="note-box">
+          <p>
+            <strong>ملاحظة بخصوص تطبيق الشاشة (Remox Remote TV — <code>com.remox.tv</code>):</strong> لا يطلب تطبيق الشاشة تسجيل دخول ولا يخزن أي حسابات مستخدمين، وإزالته من التلفاز تحذف جميع إعداداته المحلية تلقائياً.
+          </p>
+        </div>
 
         <a class="cta" href="mailto:remox046@gmail.com?subject=Account%20Deletion%20Request%20-%20Remox%20Remote">
           إرسال طلب حذف الحساب عبر البريد

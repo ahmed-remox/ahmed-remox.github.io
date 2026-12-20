@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Remox Remote — Smart TV Remote &amp; Controller</title>
-  <meta name="description" content="Remox Remote: All-in-one Android Smart TV &amp; Google TV remote control, IR blaster, virtual gamepad, touchpad, and local media casting." />
+  <title>Remox Remote &amp; Remox Remote TV — Smart TV Controller Suite</title>
+  <meta name="description" content="Remox Remote &amp; Remox Remote TV: Complete Android Smart TV &amp; Google TV remote control, virtual mouse, IR blaster, gamepad, file transfer, and local media casting." />
   <style>
     :root {
       --bg: #0b1017;
@@ -108,7 +108,7 @@
     }
     .hero p {
       color: var(--muted);
-      max-width: 680px;
+      max-width: 720px;
       margin: 0 auto 28px;
       font-size: 1.05rem;
     }
@@ -123,10 +123,10 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 13px 24px;
+      padding: 13px 22px;
       border-radius: 12px;
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       transition: transform 0.15s ease, opacity 0.15s ease;
     }
     .btn:hover { transform: translateY(-1px); text-decoration: none; }
@@ -178,6 +178,13 @@
     }
     .steps li { margin-bottom: 10px; }
     .steps strong { color: var(--text); }
+    code {
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 0.88em;
+    }
     footer {
       border-top: 1px solid var(--border);
       margin-top: 44px;
@@ -220,23 +227,27 @@
 
   <main class="container">
     <section class="hero">
-      <div class="pill">Android TV &bull; Google TV &bull; IR Blaster</div>
+      <div class="pill">Android TV &bull; Google TV &bull; Companion TV App &bull; IR Blaster</div>
       <div data-lang="ar">
         <h1>تحكّم بشاشتك الذكية بمرونة وسرعة فائقة</h1>
         <p>
-          <strong>Remox Remote</strong> يحوّل هاتفك إلى ريموت كنترول متكامل لشاشات Android TV وGoogle TV، مع لوحة لمس دقيقة، كيبورد فوري، بحث صوتي، يد ألعاب افتراضية، ودعم الأشعة تحت الحمراء (IR).
+          منظومة <strong>Remox Remote</strong> للهاتف و<strong>Remox Remote TV</strong> للشاشة تمنحك تحكماً كاملاً بشاشات Android TV وGoogle TV — مع مؤشر ماوس دقيق، كيبورد فوري، مدير ملفات محلي، يد ألعاب افتراضية، ودعم الأشعة تحت الحمراء (IR).
         </p>
       </div>
       <div data-lang="en">
         <h1>Control Your Smart TV With Speed &amp; Precision</h1>
         <p>
-          <strong>Remox Remote</strong> turns your smartphone into a complete controller for Android TV and Google TV — featuring a responsive touchpad, instant keyboard, voice search, virtual gamepad, and IR blaster support.
+          <strong>Remox Remote</strong> (Mobile) and <strong>Remox Remote TV</strong> (Companion TV App) work together to give you full control over Android TV and Google TV — featuring a smooth virtual mouse, instant keyboard, local file manager, customizable gamepad, and IR blaster support.
         </p>
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.remox.remote" target="_blank" rel="noopener">
-          <span data-lang="ar">تحميل من Google Play</span>
-          <span data-lang="en">Get it on Google Play</span>
+          <span data-lang="ar">تطبيق الهاتف (Remox Remote)</span>
+          <span data-lang="en">Phone App (Remox Remote)</span>
+        </a>
+        <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.remox.tv" target="_blank" rel="noopener">
+          <span data-lang="ar">تطبيق الشاشة (Remox Remote TV)</span>
+          <span data-lang="en">TV App (Remox Remote TV)</span>
         </a>
         <a class="btn btn-secondary" href="privacy.html">
           <span data-lang="ar">سياسة الخصوصية</span>
@@ -247,7 +258,7 @@
 
     <section id="features">
       <div data-lang="ar">
-        <h2 class="section-title">أبرز ميزات Remox Remote</h2>
+        <h2 class="section-title">أبرز ميزات منظومة Remox</h2>
         <div class="grid">
           <div class="card">
             <h3>تحكم ذكي عبر Wi-Fi وGoogle TV</h3>
@@ -255,7 +266,7 @@
           </div>
           <div class="card">
             <h3>ماوس ولوحة لمس وكيبورد</h3>
-            <p>تحريك المؤشر بسلاسة، الكتابة واللصق مباشرةً من لوحة مفاتيح هاتفك، ودعم البحث الصوتي على الشاشة.</p>
+            <p>تحريك المؤشر بسلاسة على الشاشة عبر تطبيق Remox Remote TV، مع الكتابة واللصق الفوري والبحث الصوتي من هاتفك.</p>
           </div>
           <div class="card">
             <h3>ريموت الأشعة تحت الحمراء (IR)</h3>
@@ -266,12 +277,12 @@
             <p>لوحة ألعاب افتراضية قابلة للتخصيص بالكامل لتجربة لعب مريحة على شاشة التلفاز.</p>
           </div>
           <div class="card">
-            <h3>مشاركة الوسائط المحلية</h3>
-            <p>إرسال الصور والفيديوهات والملفات من جهازك إلى الشاشة عبر شبكتك المنزلية بكل سهولة وأمان.</p>
+            <h3>مشاركة الوسائط ومدير الملفات المحلي</h3>
+            <p>بث الصور والفيديوهات وإدارة ونقل الملفات بين هاتفك والتلفاز عبر شبكتك المنزلية المحلية بأمان كامل.</p>
           </div>
           <div class="card">
-            <h3>ثيمات متعددة ولغات متنوعة</h3>
-            <p>واجهة داكنة عصرية قابلة للتخصيص مع دعم 6 لغات (العربية، الإنجليزية، التركية، الألمانية، الإسبانية، الفرنسية).</p>
+            <h3>شاشة توقف وثيمات متعددة اللغات</h3>
+            <p>ثيمات عصرية للريموت وشاشة توقف مخصصة للتلفاز مع دعم 6 لغات (العربية، الإنجليزية، التركية، الألمانية، الإسبانية، الفرنسية).</p>
           </div>
         </div>
       </div>
@@ -284,8 +295,8 @@
             <p>Fast automatic TV discovery on your local Wi-Fi network with instant navigation and media controls.</p>
           </div>
           <div class="card">
-            <h3>Touchpad, Mouse &amp; Keyboard</h3>
-            <p>Smooth pointer control, instant text typing and clipboard paste from your phone, plus voice search support.</p>
+            <h3>Virtual Mouse, Touchpad &amp; Keyboard</h3>
+            <p>Smooth on-screen cursor powered by Remox Remote TV, plus instant typing, clipboard paste, and voice search.</p>
           </div>
           <div class="card">
             <h3>IR Blaster Support</h3>
@@ -296,12 +307,12 @@
             <p>Design and use custom virtual controller layouts to play games comfortably on your big screen.</p>
           </div>
           <div class="card">
-            <h3>Local Media &amp; File Sharing</h3>
-            <p>Cast user-selected photos, videos, and files over your local home network directly to your TV.</p>
+            <h3>Local Media Casting &amp; File Manager</h3>
+            <p>Cast user-selected photos and videos or transfer and manage local files between your phone and TV over home Wi-Fi.</p>
           </div>
           <div class="card">
-            <h3>Themes &amp; Multi-Language UI</h3>
-            <p>Modern dark interface with customizable themes and support for 6 languages (AR, EN, TR, DE, ES, FR).</p>
+            <h3>TV Screensaver, Themes &amp; 6 Languages</h3>
+            <p>Modern dark themes, custom TV screensaver options, and full UI support for AR, EN, TR, DE, ES, and FR.</p>
           </div>
         </div>
       </div>
@@ -312,18 +323,18 @@
         <div data-lang="ar">
           <h2 class="section-title">دليل البدء السريع</h2>
           <ol>
-            <li>ثبّت تطبيق <strong>Remox Remote</strong> على هاتفك من متجر Google Play.</li>
-            <li>تأكد من اتصال الهاتف والتلفاز الذكي على نفس شبكة الواي فاي المنزلية.</li>
-            <li>افتح التطبيق واضغط على زر البحث للاتصال بشاشتك عبر وضع Google TV أو التطبيق المرافق على الشاشة.</li>
+            <li>ثبّت تطبيق <strong>Remox Remote</strong> على هاتفك، وتطبيق <strong>Remox Remote TV</strong> على شاشتك الذكية للحصول على كامل الميزات.</li>
+            <li>تأكد من اتصال الهاتف والتلفاز على نفس شبكة الواي فاي المنزلية.</li>
+            <li>افتح التطبيق على الهاتف واضغط على زر البحث للاتصال التلقائي بشاشتك عبر تطبيق الشاشة المرافق أو وضع Google TV.</li>
             <li>إذا كان هاتفك يحتوي على مستشعر أشعة تحت الحمراء (IR)، يمكنك إعداد ريموت IR مباشرةً من القائمة.</li>
           </ol>
         </div>
         <div data-lang="en">
           <h2 class="section-title">Quick Setup Guide</h2>
           <ol>
-            <li>Install <strong>Remox Remote</strong> on your phone from Google Play.</li>
+            <li>Install <strong>Remox Remote</strong> on your phone and <strong>Remox Remote TV</strong> on your Android TV for the complete experience.</li>
             <li>Connect both your smartphone and Smart TV to the same local Wi-Fi network.</li>
-            <li>Open the app and scan for your TV to connect via Google TV mode or the companion TV app.</li>
+            <li>Open the phone app and scan to connect automatically via the companion TV app or Google TV mode.</li>
             <li>If your phone includes an IR blaster, you can also configure IR Remote mode directly in the app.</li>
           </ol>
         </div>
@@ -334,7 +345,7 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        &copy; 2026 Remox Remote (<code>com.remox.remote</code>) &bull;
+        &copy; 2026 Remox (<code>com.remox.remote</code> &amp; <code>com.remox.tv</code>) &bull;
         <span data-lang="ar">للتواصل والدعم:</span>
         <span data-lang="en">Support:</span>
         <a href="mailto:remox046@gmail.com">remox046@gmail.com</a>
